@@ -17,6 +17,10 @@ I work across application development, backend systems, and algorithm-heavy proj
 
 ### Selected work
 
+#### [Freelance automation portfolio](https://artemoffm8.github.io/automation-portfolio/)
+
+Explore two downloadable Excel workbooks and try a customer enquiry assistant in your browser. The samples use fictional data to show how I handle duplicate records, invoice discrepancies and questions that need human review.
+
 #### [NAMI — a calmer Sudoku experience for iOS](https://github.com/artemoffM8/nami)
 
 A native iOS Sudoku app built with **SwiftUI** and **SwiftData**. Its engineering work includes a human-technique solver, deterministic integer-based scoring, an append-only game journal, and programmatically synthesized audio.
