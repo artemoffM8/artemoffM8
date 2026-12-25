@@ -1,6 +1,22 @@
-# iOS development & data automation
+# Reliable software · Python & Swift
 
-I build iOS apps in Swift and automation tools in Python. I test what happens when a worker crashes, a request arrives twice or a game resumes halfway through a move.
+I build tools for checking data and recovering from interrupted work. These hands-on examples use fictional inputs. You can inspect each decision and run the tests yourself.
+
+## [Agent Reliability Lab](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab) · Comparing agents
+
+**Can the winner change without changing a single result?** Two fictional agents worked on different tasks. Compare their full records, then score only the tasks they share.
+
+[![Agent A leads on all scored runs. Agent B leads on the six shared tasks.](https://raw.githubusercontent.com/artemoffM8/automation-portfolio/main/showcase/agent-lab/results.svg)](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab)
+
+[Compare the results](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=ru) · [Python example and tests](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab)
+
+## [JARVIS](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis) · Checking a draft
+
+A print shop asks how many cards it has. Try a standalone example of how an assistant can ask for missing context or flag conflicting records before producing a draft.
+
+[![Ready orders give a draft of 180 cards. A missing scope requires a question. A repeated order ID puts the draft on hold.](https://raw.githubusercontent.com/artemoffM8/automation-portfolio/main/showcase/jarvis/results.svg)](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis)
+
+[Answer the question](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=en&case=ambiguous) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=ru&case=ambiguous) · [Python example and tests](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis)
 
 ## [Replay Lab](https://github.com/artemoffM8/automation-portfolio/tree/main/replay) · Python & SQLite
 
@@ -26,13 +42,7 @@ One solver uses **21 techniques** to rate puzzles, explain hints and create prac
 
 ## [Automation portfolio](https://artemoffm8.github.io/automation-portfolio/?lang=en) · Six interactive demos
 
-Try these examples with fictional data in your browser. Each one shows what the workflow does when something goes wrong.
-
-| Try it | What to check |
-| --- | --- |
-| [Replay a booking](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-telegram) | Confirm an appointment and resend the event. The record count should stay at one. |
-| [Check an invoice](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-invoice) | Find the $5 difference on invoice A-102 and correct the total. |
-| [Clean a directory](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-excel) | Change a phone number to see which records need human review. |
+Try [invoice checks](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-invoice), [directory cleanup](https://artemoffm8.github.io/automation-portfolio/?lang=en#demo-excel) and booking retries in your browser.
 
 [All six demos](https://artemoffm8.github.io/automation-portfolio/?lang=en) · [Демо на русском](https://artemoffm8.github.io/automation-portfolio/?lang=ru) · [Source and sample files](https://github.com/artemoffM8/automation-portfolio)
 
