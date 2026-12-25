@@ -8,7 +8,7 @@ I build tools for checking data and recovering from interrupted work. These hand
 
 [![Agent A leads on all scored runs. Agent B leads on the six shared tasks.](https://raw.githubusercontent.com/artemoffM8/automation-portfolio/main/showcase/agent-lab/results.svg)](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab)
 
-[Compare the results](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=ru) · [Python example and tests](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab)
+[Compare the results](https://artemoffm8.github.io/automation-portfolio/showcase/agent-lab/?lang=en) · [На русском](https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/agent-lab/README.ru.md) · [Python example and tests](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/agent-lab)
 
 ## [JARVIS](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis) · Checking a draft
 
@@ -16,7 +16,7 @@ A print shop asks how many cards it has. Try a standalone example of how an assi
 
 [![Ready orders give a draft of 180 cards. A missing scope requires a question. A repeated order ID puts the draft on hold.](https://raw.githubusercontent.com/artemoffM8/automation-portfolio/main/showcase/jarvis/results.svg)](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis)
 
-[Answer the question](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=en&case=ambiguous) · [На русском](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=ru&case=ambiguous) · [Python example and tests](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis)
+[Answer the question](https://artemoffm8.github.io/automation-portfolio/showcase/jarvis/?lang=en&case=ambiguous) · [На русском](https://github.com/artemoffM8/automation-portfolio/blob/main/showcase/jarvis/README.ru.md) · [Python example and tests](https://github.com/artemoffM8/automation-portfolio/tree/main/showcase/jarvis)
 
 ## [Replay Lab](https://github.com/artemoffM8/automation-portfolio/tree/main/replay) · Python & SQLite
 
