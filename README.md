@@ -1,6 +1,14 @@
 # iOS development & data automation
 
-I build Swift apps and Python tools. I like to test what happens when an action runs twice. In NAMI, replaying a move should restore the same score. In a booking system, a retry should leave just one appointment.
+I build iOS apps in Swift and automation tools in Python. I test what happens when a worker crashes, a request arrives twice or a game resumes halfway through a move.
+
+## [Replay Lab](https://github.com/artemoffM8/automation-portfolio/tree/main/replay) · Python & SQLite
+
+**One booking, 100 deliveries.** The worker saves an appointment and dies before it can reply. What happens when the same request comes back?
+
+[![Replay Lab. After losing the first response, plain inserts store 100 bookings. A unique event ID leaves one.](https://raw.githubusercontent.com/artemoffM8/automation-portfolio/main/replay/comparison.svg)](https://github.com/artemoffM8/automation-portfolio/tree/main/replay)
+
+[Replay the experiment](https://artemoffm8.github.io/automation-portfolio/replay/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/replay/?lang=ru) · [Python source](https://github.com/artemoffM8/automation-portfolio/blob/main/replay/replay.py) · [Crash and concurrency tests](https://github.com/artemoffM8/automation-portfolio/blob/main/replay/test_replay.py)
 
 ## [NAMI](https://github.com/artemoffM8/nami) · Sudoku for iOS
 
