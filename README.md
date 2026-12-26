@@ -8,7 +8,12 @@ I build apps for Mac and iPhone in Swift. My Python experiments explore how soft
 
 Turn a GPS track into a mountain film. In my fork of [Vincent Neo’s Avenue](https://github.com/vincentneo/Avenue-GPX-Viewer), I built a **Metal** terrain renderer, a camera keyframe editor and a **4K** export pipeline with **AVFoundation**.
 
-[![Three views of the Tour du Mont Blanc. Fly over the ridges, follow the trail with live elevation, or animate the camera at sunset.](https://raw.githubusercontent.com/artemoffM8/Avenue-Cinematic-Studio/studio-preview-1/Demo/flight.webp)](https://github.com/artemoffM8/Avenue-Cinematic-Studio/releases/tag/studio-preview-1)
+<a href="https://github.com/artemoffM8/Avenue-Cinematic-Studio/releases/tag/studio-preview-1">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/artemoffM8/artemoffM8/main/assets/mont-blanc-still.webp">
+    <img src="https://raw.githubusercontent.com/artemoffM8/artemoffM8/main/assets/mont-blanc.webp" width="988" alt="Three views of the Tour du Mont Blanc. A flight over the ridges, a moving trail marker with live elevation and a sunset shot with camera keyframes.">
+  </picture>
+</a>
 
 <sub>Tour du Mont Blanc · 43.88 km · Route © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via TrekTMB · EU-DEM · NASA SRTM · <a href="https://github.com/artemoffM8/Avenue-Cinematic-Studio/blob/master/Demo/SOURCES.md">Credits</a></sub>
 
