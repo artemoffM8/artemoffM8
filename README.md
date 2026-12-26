@@ -1,8 +1,20 @@
-# Software Engineer · Python & Swift
+# Software Engineer · Swift & Python
 
-I build iOS apps and Python tools. I test how they recover from crashes, handle duplicate requests and catch conflicting data.
+I build apps for Mac and iPhone in Swift. My Python experiments explore how software recovers from crashes and handles duplicate requests.
 
 **[Résumé · PDF](https://github.com/artemoffM8/automation-portfolio/blob/main/engineering/artemoffM8-Resume.pdf)** · [Portfolio](https://artemoffm8.github.io/automation-portfolio/engineering/) · [На русском](https://artemoffm8.github.io/automation-portfolio/engineering/ru.html) · [Automation demos](https://artemoffm8.github.io/automation-portfolio/?lang=en)
+
+## [Avenue Cinematic Studio](https://github.com/artemoffM8/Avenue-Cinematic-Studio) · macOS
+
+Turn a GPS track into a mountain film. In my fork of [Vincent Neo’s Avenue](https://github.com/vincentneo/Avenue-GPX-Viewer), I built a **Metal** terrain renderer, a camera keyframe editor and a **4K** export pipeline with **AVFoundation**.
+
+[![Three views of the Tour du Mont Blanc. Fly over the ridges, follow the trail with live elevation, or animate the camera at sunset.](https://raw.githubusercontent.com/artemoffM8/Avenue-Cinematic-Studio/studio-preview-1/Demo/flight.webp)](https://github.com/artemoffM8/Avenue-Cinematic-Studio/releases/tag/studio-preview-1)
+
+<sub>Tour du Mont Blanc · 43.88 km · Route © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> via TrekTMB · EU-DEM · NASA SRTM · <a href="https://github.com/artemoffM8/Avenue-Cinematic-Studio/blob/master/Demo/SOURCES.md">Credits</a></sub>
+
+**[Download Alpenglow · 4K MP4 · 15 s](https://github.com/artemoffM8/Avenue-Cinematic-Studio/releases/download/studio-preview-1/Alpenglow-Sound-4K.mp4)** · [All three films](https://github.com/artemoffM8/Avenue-Cinematic-Studio/releases/tag/studio-preview-1) · [Metal shader](https://github.com/artemoffM8/Avenue-Cinematic-Studio/blob/master/Avenue/Terrain.metal) · [52 tests passed](https://github.com/artemoffM8/Avenue-Cinematic-Studio/actions/runs/51887960051)
+
+**Does the camera stay on beat?** Across two exported films, all 11 interior camera keyframes landed within **15 ms** of their target beats. [How I checked the timing](https://github.com/artemoffM8/Avenue-Cinematic-Studio/blob/master/Docs/Engineering.md#verification)
 
 ## [NAMI](https://github.com/artemoffM8/nami) · iOS app
 
