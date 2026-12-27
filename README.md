@@ -43,6 +43,12 @@ A worker saves an appointment and exits before replying. I sent the same fiction
 
 [Run it locally](https://github.com/artemoffM8/automation-portfolio/tree/main/replay#run-it-locally) · [Test cases](https://github.com/artemoffM8/automation-portfolio/blob/main/replay/test_replay.py) · [Interactive replay](https://artemoffm8.github.io/automation-portfolio/replay/?lang=en) · [На русском](https://artemoffm8.github.io/automation-portfolio/replay/?lang=ru)
 
+## [AI Radar](https://artemoffm8.github.io/ai-radar/) · Python, live
+
+A page that follows stars and stable releases for 12 AI and developer projects, plus new models and price changes on OpenRouter. One Python program using only the standard library collects the data **every six hours** and publishes it to GitHub Pages. When a source is down, the page keeps the last known numbers with their date.
+
+[Open the live page](https://artemoffm8.github.io/ai-radar/) (in Russian) · [Update history](https://github.com/artemoffM8/ai-radar/commits/gh-pages/)
+
 ## Evaluation and data checks
 
 Two standalone Python exercises use synthetic inputs. Neither runs a live model.
