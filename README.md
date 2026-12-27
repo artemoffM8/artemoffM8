@@ -4,6 +4,19 @@ I build apps for Mac and iPhone in Swift. My Python experiments explore how soft
 
 **[Résumé · PDF](https://github.com/artemoffM8/automation-portfolio/blob/main/engineering/artemoffM8-Resume.pdf)** · [Portfolio](https://artemoffm8.github.io/automation-portfolio/engineering/) · [На русском](https://artemoffm8.github.io/automation-portfolio/engineering/ru.html) · [Automation demos](https://artemoffm8.github.io/automation-portfolio/?lang=en)
 
+## [OrbitTrace](https://github.com/artemoffM8/OrbitTrace) · Swift & C++
+
+**Which satellite did you see?** I turned the offline search in [ORBIT Observatory](https://github.com/artemoffM8/ORBIT-Observatory) into an open-source Swift package. It ranks satellite passes against a sketch of the path, your location and the approximate time.
+
+**[Read the matcher](https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/OrbitTrace/TraceMatcher.swift#L35)** · [Run the benchmark](https://github.com/artemoffM8/OrbitTrace#try-it) · [Check the geometry against Skyfield](https://github.com/artemoffM8/OrbitTrace#independent-geometry-check)
+
+<a href="https://github.com/artemoffM8/ORBIT-Observatory#one-line-in-the-sky-two-catalog-entries"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/main/images/rewind.jpg" width="49%" alt="A sketched arc over Chamonix matches both the ISS and Crew Dragon 13 in ORBIT Rewind."></a>
+<a href="https://github.com/artemoffM8/ORBIT-Observatory#one-line-in-the-sky-two-catalog-entries"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/main/images/in-orbit.jpg" width="49%" alt="ORBIT follows the selected ISS pass from the ground to a simulated view above Earth."></a>
+
+<sub>ORBIT Observatory · The ISS and a docked Crew Dragon appear as one point of light in this replay. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Image and data credits</a></sub>
+
+**What if the right answer is missing?** With a duration estimate, the right satellite ranked first on **1,267 of 1,295 simulated tracks**. All 599 strong matches were correct. When I removed the true satellite from each search, the same rule produced **12 false positives**. [What this simulation can and can’t tell us](https://github.com/artemoffM8/OrbitTrace#results-on-simulated-lines)
+
 ## [Avenue Cinematic Studio](https://github.com/artemoffM8/Avenue-Cinematic-Studio) · macOS
 
 Turn a GPS track into a mountain film. In my fork of [Vincent Neo’s Avenue](https://github.com/vincentneo/Avenue-GPX-Viewer), I built a **Metal** terrain renderer, a camera keyframe editor and a **4K** export pipeline with **AVFoundation**.
@@ -39,7 +52,7 @@ A Sudoku tutor built with SwiftUI and SwiftData. One solver uses **21 techniques
 
 ## [ORBIT Observatory](https://github.com/artemoffM8/ORBIT-Observatory) · macOS preview
 
-Draw the path of a light you saw in the night sky and see which satellites fit. Built with **SwiftUI**, **Metal** and the **SGP4** orbit model. The app also plans an observing night and replays 24 hours of 1,536 satellites offline.
+Plan a night of observing, replay a lunar transit or follow a satellite from the horizon into orbit. I built the Mac app with **SwiftUI** and **Metal**. Its offline replay covers 24 hours and 1,536 satellites.
 
 <a href="https://github.com/artemoffM8/ORBIT-Observatory">
   <img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/main/images/observatory.jpg" width="988" alt="ORBIT Observatory showing a predicted satellite transit across the Moon above the mountains of Chamonix, with a timeline of the night">
@@ -47,9 +60,9 @@ Draw the path of a light you saw in the night sky and see which satellites fit. 
 
 <sub>Simulation · Orbital data from USSPACECOM / Space-Track.org via CelesTrak · Lunar maps from NASA GSFC and Arizona State University · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Credits</a></sub>
 
-**How often is the match right?** In 1,295 synthetic traces, the correct satellite ranked first **1,267 times**. With that satellite removed from the catalog, 12 traces still got a strong but wrong match. [How I tested it and the known limits](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md)
+[Watch the film · 24 s](https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4) · [Mac preview](https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.0.0) (not notarized) · [First night guide](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/first-night.md) · [Preview checks](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md)
 
-[Watch the film · 24 s](https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4) · [Mac preview](https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.0.0) (not notarized) · [First night guide](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/first-night.md). The app source is private.
+The app source is private. The [OrbitTrace search package](https://github.com/artemoffM8/OrbitTrace) is open source.
 
 ## [Replay Lab](https://github.com/artemoffM8/automation-portfolio/tree/main/replay) · Python & SQLite
 
