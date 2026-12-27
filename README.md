@@ -47,7 +47,7 @@ A worker saves an appointment and exits before replying. I sent the same fiction
 
 A page that follows stars and stable releases for 12 AI and developer projects, plus new models and price changes on OpenRouter. One Python program using only the standard library collects the data **every six hours** and publishes it to GitHub Pages. When a source is down, the page keeps the last known numbers with their date.
 
-[Open the live page](https://artemoffm8.github.io/ai-radar/) (in Russian) · [Update history](https://github.com/artemoffM8/ai-radar/commits/gh-pages/)
+[Open the live page](https://artemoffm8.github.io/ai-radar/) (in Russian) · [Source code](https://github.com/artemoffM8/ai-radar) · [129 offline tests](https://github.com/artemoffM8/ai-radar#run-the-tests) · [Update history](https://github.com/artemoffM8/ai-radar/commits/gh-pages/)
 
 ## Evaluation and data checks
 
