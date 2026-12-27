@@ -37,6 +37,20 @@ A Sudoku tutor built with SwiftUI and SwiftData. One solver uses **21 techniques
 
 [Engineering notes](https://github.com/artemoffM8/nami/blob/main/docs/ENGINEERING_CASE_STUDY.md) · [Replay test](https://github.com/artemoffM8/nami/blob/main/Packages/NamiDomain/Tests/NamiDomainTests/SessionJournalTests.swift#L259) · [Русское описание](https://github.com/artemoffM8/nami/blob/main/README.ru.md)
 
+## [ORBIT Observatory](https://github.com/artemoffM8/ORBIT-Observatory) · macOS preview
+
+Draw the path of a light you saw in the night sky and see which satellites fit. Built with **SwiftUI**, **Metal** and the **SGP4** orbit model. The app also plans an observing night and replays 24 hours of 1,536 satellites offline.
+
+<a href="https://github.com/artemoffM8/ORBIT-Observatory">
+  <img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/main/images/observatory.jpg" width="988" alt="ORBIT Observatory showing a predicted satellite transit across the Moon above the mountains of Chamonix, with a timeline of the night">
+</a>
+
+<sub>Simulation · Orbital data from USSPACECOM / Space-Track.org via CelesTrak · Lunar maps from NASA GSFC and Arizona State University · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Credits</a></sub>
+
+**How often is the match right?** In 1,295 synthetic traces, the correct satellite ranked first **1,267 times**. With that satellite removed from the catalog, 12 traces still got a strong but wrong match. [How I tested it and the known limits](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md)
+
+[Watch the film · 24 s](https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4) · [Mac preview](https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.0.0) (not notarized) · [First night guide](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/first-night.md). The app source is private.
+
 ## [Replay Lab](https://github.com/artemoffM8/automation-portfolio/tree/main/replay) · Python & SQLite
 
 A worker saves an appointment and exits before replying. I sent the same fictional request 100 times. Plain inserts left **100 rows**. A unique event ID left **one**. A separate test exercises 12 concurrent writers.
