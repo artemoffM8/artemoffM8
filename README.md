@@ -4,18 +4,33 @@ I build apps for Mac and iPhone in Swift. My Python experiments explore how soft
 
 **[Résumé · PDF](https://github.com/artemoffM8/automation-portfolio/blob/main/engineering/artemoffM8-Resume.pdf)** · [Portfolio](https://artemoffm8.github.io/automation-portfolio/engineering/) · [На русском](https://artemoffm8.github.io/automation-portfolio/engineering/ru.html) · [Automation demos](https://artemoffm8.github.io/automation-portfolio/?lang=en)
 
+## [ORBIT Observatory 1.3.0](https://github.com/artemoffM8/ORBIT-Observatory) · SwiftUI & Metal
+
+**What just flew by?** Draw the path of a light across the sky. Rewind finds likely satellites, lets you follow one into orbit and brings you back to your sketch. The Mac app now predicts crossings of the Sun and works in English and Russian.
+
+**[Get the Mac preview · 1.3.0](https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.3.0)** · [Explore four screenshots](https://artemoffm8.github.io/automation-portfolio/engineering/#orbit-gallery) · [Watch the 24-second film · v1.0](https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4) · [First night guide](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/first-night.md)
+
+<a href="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/solar-transit.jpg"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/solar-transit.jpg" width="49%" alt="SENTINEL-3A crosses the Sun in a simulated 3.54-second transit. The app shows an eye safety warning."></a>
+<a href="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/observatory.jpg"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/observatory.jpg" width="49%" alt="A simulated 1.61-second crossing of the Moon by STARLINK-3270 above Chamonix, alongside the night planner."></a>
+
+<sub>Simulations over Chamonix · Sun, 3.54 s · Moon, 1.61 s · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Data and image credits</a></sub>
+
+**How did I check the timing?** I reran the solar transit calculation in Python with Skyfield and JPL DE421. Both models found the same 12 crossings in the CelesTrak Active subset over Chamonix. Their midpoint times agreed within **0.1 seconds**. [Verification report · 119 XCTest cases passed](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md#transits-and-eclipses)
+
+<sub>Apple silicon · macOS 14+ · Ad hoc signed, no Apple notarization. The app source is private. OrbitTrace is open source.</sub>
+
 ## [OrbitTrace](https://github.com/artemoffM8/OrbitTrace) · Swift & C++
 
-**Which satellite did you see?** I turned the offline search in [ORBIT Observatory](https://github.com/artemoffM8/ORBIT-Observatory) into an open-source Swift package. It ranks satellite passes against a sketch of the path, your location and the approximate time.
+I extracted Rewind’s offline search into a Swift package. It compares 17 points along your sketch with predicted paths, so the speed of your pen doesn’t affect the result.
 
-**[Read the matcher](https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/OrbitTrace/TraceMatcher.swift#L35)** · [Run the benchmark](https://github.com/artemoffM8/OrbitTrace#try-it) · [Check the geometry against Skyfield](https://github.com/artemoffM8/OrbitTrace#independent-geometry-check)
+**[Try a match in the browser](https://artemoffm8.github.io/automation-portfolio/engineering/#orbittrace)** · [Read the matcher](https://github.com/artemoffM8/OrbitTrace/blob/main/Sources/OrbitTrace/TraceMatcher.swift#L35) · [Run the benchmark](https://github.com/artemoffM8/OrbitTrace#try-it) · [Check the geometry](https://github.com/artemoffM8/OrbitTrace#independent-geometry-check)
 
-<a href="https://github.com/artemoffM8/ORBIT-Observatory#one-line-in-the-sky-two-catalog-entries"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/main/images/rewind.jpg" width="49%" alt="A sketched arc over Chamonix matches both the ISS and Crew Dragon 13 in ORBIT Rewind."></a>
-<a href="https://github.com/artemoffM8/ORBIT-Observatory#one-line-in-the-sky-two-catalog-entries"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/main/images/in-orbit.jpg" width="49%" alt="ORBIT follows the selected ISS pass from the ground to a simulated view above Earth."></a>
+<a href="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/rewind.jpg"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/rewind.jpg" width="49%" alt="Rewind matches a sketched arc to the ISS with Crew Dragon 13 docked."></a>
+<a href="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/in-orbit.jpg"><img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/v1.3.0/images/in-orbit.jpg" width="49%" alt="Following the same ISS pass into orbit above the sunlit edge of Earth."></a>
 
-<sub>ORBIT Observatory · The ISS and a docked Crew Dragon appear as one point of light in this replay. <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Image and data credits</a></sub>
+<sub>One point of light, two catalog entries · <a href="https://github.com/artemoffM8/ORBIT-Observatory#one-line-in-the-sky-two-catalog-entries">Why the ISS and Crew Dragon appear together</a></sub>
 
-**What if the right answer is missing?** With a duration estimate, the right satellite ranked first on **1,267 of 1,295 simulated tracks**. All 599 strong matches were correct. When I removed the true satellite from each search, the same rule produced **12 false positives**. [What this simulation can and can’t tell us](https://github.com/artemoffM8/OrbitTrace#results-on-simulated-lines)
+**What if the right satellite is missing?** With an estimated duration, the right satellite ranked first on **1,267 of 1,295 simulated tracks**. Removing the target produced 12 strong false matches. An independent start time accurate to ±2 seconds cut that to 8. On a separate Skyfield sample, the count fell from 5 to 1. [Results and limits of the simulation](https://github.com/artemoffM8/OrbitTrace#independent-sample-and-timing-evidence)
 
 ## [Avenue Cinematic Studio](https://github.com/artemoffM8/Avenue-Cinematic-Studio) · macOS
 
@@ -49,20 +64,6 @@ A Sudoku tutor built with SwiftUI and SwiftData. One solver uses **21 techniques
 **What happens after an interruption?** A move can change the board, clear notes and earn points. I grouped these events into one command so replay can restore a consistent game. The two Swift packages have [176 tests](https://github.com/artemoffM8/nami#run-the-checks).
 
 [Engineering notes](https://github.com/artemoffM8/nami/blob/main/docs/ENGINEERING_CASE_STUDY.md) · [Replay test](https://github.com/artemoffM8/nami/blob/main/Packages/NamiDomain/Tests/NamiDomainTests/SessionJournalTests.swift#L259) · [Русское описание](https://github.com/artemoffM8/nami/blob/main/README.ru.md)
-
-## [ORBIT Observatory](https://github.com/artemoffM8/ORBIT-Observatory) · macOS preview
-
-Plan a night of observing, replay a lunar transit or follow a satellite from the horizon into orbit. I built the Mac app with **SwiftUI** and **Metal**. Its offline replay covers 24 hours and 1,536 satellites.
-
-<a href="https://github.com/artemoffM8/ORBIT-Observatory">
-  <img src="https://raw.githubusercontent.com/artemoffM8/ORBIT-Observatory/main/images/observatory.jpg" width="988" alt="ORBIT Observatory showing a predicted satellite transit across the Moon above the mountains of Chamonix, with a timeline of the night">
-</a>
-
-<sub>Simulation · Orbital data from USSPACECOM / Space-Track.org via CelesTrak · Lunar maps from NASA GSFC and Arizona State University · <a href="https://github.com/artemoffM8/ORBIT-Observatory/blob/main/credits/Credits.txt">Credits</a></sub>
-
-[Watch the film · 24 s](https://github.com/artemoffM8/ORBIT-Observatory/releases/download/v1.0.0/ORBIT-Observatory.mp4) · [Mac preview](https://github.com/artemoffM8/ORBIT-Observatory/releases/tag/v1.0.0) (not notarized) · [First night guide](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/first-night.md) · [Preview checks](https://github.com/artemoffM8/ORBIT-Observatory/blob/main/docs/verification.md)
-
-The app source is private. The [OrbitTrace search package](https://github.com/artemoffM8/OrbitTrace) is open source.
 
 ## [Replay Lab](https://github.com/artemoffM8/automation-portfolio/tree/main/replay) · Python & SQLite
 
